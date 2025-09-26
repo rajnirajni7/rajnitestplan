@@ -6,7 +6,7 @@ List of Components to Test
 
 User Interface (UI) elements (forms, buttons, navigation, error messages).
 
-Backend functionality (business logic, APIs, data processing).
+Backend functionality (business logic, APIs, data processing).==
 
 Database (data integrity, CRUD operations, constraints, query performance).
 
