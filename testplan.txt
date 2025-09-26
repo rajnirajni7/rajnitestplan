@@ -1,0 +1,61 @@
+rajni
+23099867
+1. Establish and Identify the Components
+
+List of Components to Test
+
+User Interface (UI) elements (forms, buttons, navigation, error messages).
+
+Backend functionality (business logic, APIs, data processing).
+
+Database (data integrity, CRUD operations, constraints, query performance).
+
+Security (authentication, authorization, input validation, session handling).
+
+Integration points (external APIs, payment gateways, third-party services).
+
+Performance (response time, load handling, scalability).
+
+Compatibility (cross-browser, mobile vs. desktop, OS versions).
+
+Testing Approaches
+
+Unit Testing → Each component is tested individually (e.g., a single function, method, or module).
+
+Integration Testing → Interaction between components (UI ↔ backend, backend ↔ database).
+
+System Testing → End-to-end testing of the full application as a whole.
+
+Regression Testing → Ensuring existing features still work after updates or fixes.
+
+2. Roles and Responsibilities
+
+Test Manager / QA Lead
+
+Defines testing scope, strategy, and timeline.
+
+Coordinates tasks among team members.
+
+QA Engineers / Testers
+
+Develop test cases and execute them.
+
+Document test results and report defects.
+
+Developers
+
+Write unit tests.
+
+Fix defects found during testing.
+
+Business Analyst / Product Owner
+
+Validate test coverage against business requirements.
+
+Approve test results for release readiness.
+
+Support Staff (if applicable)
+
+Assist with test data preparation.
+
+Provide access to environments and tools
