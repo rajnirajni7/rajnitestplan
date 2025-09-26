@@ -59,3 +59,37 @@ Support Staff (if applicable)
 Assist with test data preparation.
 
 Provide access to environments and tools
+
+3. Document the Test Plan
+
+List of Tests to Develop
+
+Functional Tests (login, signup, CRUD operations, transactions).
+
+Non-Functional Tests (performance, security, usability, compatibility).
+
+User Acceptance Tests (UAT) aligned with end-user scenarios.
+
+Automation Tests for regression and repetitive scenarios.
+
+Timeframe for Developing Each Test
+
+Unit Tests → Written alongside code development.
+
+Integration Tests → After modules are ready and connected.
+
+System Tests → Once the application is feature-complete.
+
+UAT → At the final stage before deployment.
+
+Dealing with Failed or Inconclusive Results
+
+Log defects in a tracking system (e.g., Jira, Bugzilla).
+
+Prioritize issues (Critical, High, Medium, Low).
+
+Retest after fixes are applied.
+
+For inconclusive results, adjust the test environment or refine the test case.
+
+Document all failures and resolutions for transparency.
